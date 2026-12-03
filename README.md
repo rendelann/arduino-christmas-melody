@@ -2,31 +2,23 @@
 
 Christmas melody on Arduino: 8 LEDs light up with each note of "We Wish You a Merry Christmas." Simulated in Tinkercad, built for real.
 
-## Demo
-
-| Tinkercad simulation |
-| ![Tinkercad circuit](circuit.png) 
-
-### Schematic
-
-![Schematic diagram](schematic.png)
-
 ##  Components
+<img width="727" height="564" alt="Screenshot 2026-12-03 225533" src="https://github.com/user-attachments/assets/90918427-cf72-4892-a0a6-ea8e8fd2c3e2" />
 
-- 1 × Arduino Uno
+- 1 × Arduino Uno R3
 - 1 × Breadboard
-- 8 × Red LEDs
+- 8 × LEDs
 - 8 × Resistors (220 Ω)
-- 1 × Piezo buzzer
+- 1 × Passive Piezo buzzer
 - 1 × Push button
-- Jumper wires
+- 16 x Jumper wires (male-to-male)
 
 ##  Wiring
 
 Each LED stands for one note of the scale, so you can see the melody as it plays.
 
 | Component | Arduino pin | Note |
-|---|---|---|
+
 | Push button | D2 | Starts the song |
 | Piezo buzzer (+) | D4 | Plays the melody |
 | LED 1 | D5 | C4 |
@@ -56,10 +48,10 @@ Notes use pitch constants (e.g. `NOTE_E4`, `NOTE_G4`) and rhythm values (`quarte
 ##  How to run
 
 1. Open `merry_christmas.ino` in the Arduino IDE
-2. Go to **Tools → Board** and select **Arduino Uno**
-3. Select the correct port under **Tools → Port**
-4. Click **Upload**
-5. Press the button and enjoy the song 🎶
+2. Go to Tools → Board and select Arduino Uno
+3. Select the correct port under Tools → Port
+4. Click Upload
+5. Press the button and enjoy the song 
 
 Or try the simulation on Tinkercad: [](https://www.tinkercad.com/things/bh9rzN53A75-arduino-christmas-melody)]
 
