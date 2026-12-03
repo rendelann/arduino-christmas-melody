@@ -2,8 +2,12 @@
 
 Christmas melody on Arduino: 8 LEDs light up with each note of "We Wish You a Merry Christmas." Simulated in Tinkercad, built for real.
 
+## Demo
+Schematic Diagram: 
+<img width="727" height="564" alt="Screenshot 2026-12-03 225533" src="https://github.com/user-attachments/assets/a3e9cd2b-c512-4495-a6cb-9ee1b1d17d34" />
+
+
 ##  Components
-<img width="727" height="564" alt="Screenshot 2026-12-03 225533" src="https://github.com/user-attachments/assets/90918427-cf72-4892-a0a6-ea8e8fd2c3e2" />
 
 - 1 × Arduino Uno R3
 - 1 × Breadboard
